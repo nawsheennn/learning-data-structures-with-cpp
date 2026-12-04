@@ -1,5 +1,7 @@
 #include <iostream>
-#include "UnsortedType.cpp"
+//#include "UnsortedType.cpp" /* do not use more inclusions than necessary */
+#include "UnsortedType.h" 
+//#include "studentInfo.h"
 using namespace std;
 
 int main()
@@ -11,10 +13,7 @@ int main()
     studentInfo s4 (15467, "Ramsey", 3.1);
     studentInfo s5 (16285, "Arya", 3.1);
     
-    /*s5.printInfo();
-    studentInfo info[5];
-    info[1] = s2;
-    info[1].printInfo();*/ //used these to test code
+    //s1.printInfo();
     
     UnsortedType u1;
     
@@ -24,8 +23,16 @@ int main()
     u1.InsertItem(s4);
     u1.InsertItem(s5);
     
-    //u1.DeleteItem(studentInfo(15467, "Ramsey", 3.1)); //this would have worked too
-    u1.DeleteItem(15467);
+    /*UnsortedType <int> u2;
+    u2.InsertItem(4);
+    u2.InsertItem(1);
+    u2.InsertItem(2);*/
+    
+    //u1.DeleteItem(s4);
+    //u1.RetrieveItem(s3);
+    
+    u1.DeleteItem(studentInfo(15467, "Ramsey", 3.1));
+    //u1.DeleteItem(15467);
     
     bool a;
     studentInfo s6;
