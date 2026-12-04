@@ -11,3 +11,5 @@ I also implemented the following in this repository:
 - Singly linked list with functions for inserting and deleting items at both the beginning and the end
 - Delimiter matching using stack 
 - Recursive solution for the Tower of Hanoi problem
+
+Required knowledge of Object Oriented Programming, including classes, objects, inheritance, encapsulation, abstraction, and polymorphism.
